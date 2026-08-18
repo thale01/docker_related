@@ -8,7 +8,7 @@ app.get('/', (req, res) => {
         {
             id:1,
             employee_name: "John Doe",
-            employee_salary: 50000,
+            employee_salary: 600000,
             employee_age: 30,
         },
 
