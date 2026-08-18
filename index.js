@@ -20,16 +20,23 @@ app.get('/', (req, res) => {
         },
 
          {
-            id:1,
+            id:3,
             employee_name: "ash",
             employee_salary: 70000,
             employee_age: 22,
         },
 
          {
-            id:1,
+            id:4,
             employee_name: "asidhi",
             employee_salary: 70000,
+            employee_age: 30,
+        },
+
+        {
+            id:5,
+            employee_name: "asiddhi",
+            employee_salary: 700000,
             employee_age: 30,
         },
     ]
