@@ -8,7 +8,7 @@ app.get('/', (req, res) => {
         {
             id:1,
             employee_name: "John Doe",
-            employee_salary: 600000,
+            employee_salary: 6000,
             employee_age: 30,
         },
 
@@ -46,3 +46,4 @@ app.get('/', (req, res) => {
 app.listen(4000, () => {
   console.log('app is running on port 4000');
 })
+
